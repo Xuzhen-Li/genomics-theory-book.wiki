@@ -1,1 +1,143 @@
-Welcome to the genomics-theory-book wiki!
+<!-- This page is generated from book/INDEX.md and book/INDEX.zh.md in the Xuzhen-Li/genomics-theory-book repository after each update of main. Changes made here on the Wiki website are overwritten. Edit the index files in the repository instead. -->
+
+# Genomics Theory Book
+
+This Wiki is a reading copy of the book chapters from the [Xuzhen-Li/genomics-theory-book](https://github.com/Xuzhen-Li/genomics-theory-book) repository. The Wiki is updated from that repository when main changes. To change a chapter, edit the file in the repository. Edits made on the Wiki website are overwritten.
+
+The contents list, status table, figures, figure scripts and licence stay in the repository:
+
+- [Contents (English)](https://github.com/Xuzhen-Li/genomics-theory-book/blob/main/book/INDEX.md)
+- [目录（中文）](https://github.com/Xuzhen-Li/genomics-theory-book/blob/main/book/INDEX.zh.md)
+- [Status table](https://github.com/Xuzhen-Li/genomics-theory-book/blob/main/book/STATUS.md)
+- [地位总表](https://github.com/Xuzhen-Li/genomics-theory-book/blob/main/book/STATUS.zh.md)
+- [Book README](https://github.com/Xuzhen-Li/genomics-theory-book/blob/main/book/README.md)
+- [Licence](https://github.com/Xuzhen-Li/genomics-theory-book/blob/main/book/LICENSE.md)
+- [Figures](https://github.com/Xuzhen-Li/genomics-theory-book/blob/main/book/figures)
+
+English contents are first; the Chinese contents follow.
+
+## Contents
+
+### I. Inheritance and populations
+
+1. [Mendelian inheritance and its exceptions](01-mendelian-inheritance) — Verified
+2. [The Hardy–Weinberg principle](02-hardy-weinberg) — Verified (null model)
+3. [The neutral theory of molecular evolution](03-neutral-theory) — Partly verified
+4. [The nearly neutral theory](04-nearly-neutral-theory) — Partly verified
+
+### II. Genealogies, clocks and recombination
+
+5. [The coalescent](05-coalescent) — Verified (mathematical framework)
+6. [The molecular clock](06-molecular-clock) — Partly verified
+7. [Recombination landscapes and linkage disequilibrium](07-recombination-ld) — Verified
+
+### III. Selection in the genome
+
+8. [Linked selection and Lewontin’s paradox](08-linked-selection) — Verified (phenomenon); relative roles contested
+9. [Hard and soft sweeps](09-hard-soft-sweeps) — Verified (sweeps); hard versus soft frequency contested
+10. [Genetic load and the cost of domestication](10-genetic-load-domestication) — Partly verified
+11. [Muller’s ratchet and the advantages of sex](11-muller-ratchet-sex) — Verified (ratchet in non-recombining genomes); advantages of sex partly verified
+12. [Introgression and hybrid speciation](12-introgression-hybrid-speciation) — Verified (introgression); homoploid hybrid speciation partly verified
+
+### IV. Classical theory of adaptation and structure
+
+13. [Fisher’s fundamental theorem and geometric model](13-fisher-fundamental-theorem-geometric-model) — Verified (fundamental theorem); geometric model partly verified
+14. [Population structure: isolation by distance and shifting balance](14-population-structure) — Verified (isolation by distance); shifting balance contested
+
+### V. Genome size and non-coding DNA
+
+15. [The C-value enigma](15-c-value-enigma) — Verified (genome size decoupled from gene number); causes partly verified
+16. [Junk DNA and the ENCODE debate](16-junk-dna-encode) — Verified (large non-functional fraction); ENCODE 80% as function rejected
+17. [Selfish DNA and transposable elements](17-selfish-dna-transposable-elements) — Verified (selfish spread); regular adaptive role partly verified
+18. [The drift-barrier and mutational-hazard hypotheses](18-drift-barrier-mutational-hazard) — Partly verified (drift barrier); mutational hazard contested
+
+### VI. Duplication, polyploidy and dosage
+
+19. [Gene duplication: Ohno and subfunctionalization](19-gene-duplication-ohno-subfunctionalization) — Verified (most duplicates lost; source of new genes); subfunctionalization as main route partly verified
+20. [The gene balance (dosage) hypothesis](20-gene-balance-dosage) — Verified (dosage balance and reciprocal retention); as a general rule partly verified
+21. [Is polyploidy an evolutionary dead end?](21-polyploidy-dead-end) — Partly verified (lower diversification of recent polyploids); long-run dead end contested
+22. [Biased fractionation and subgenome dominance](22-biased-fractionation-subgenome-dominance) — Verified (after many allopolyploidies); causes partly verified
+
+### VII. Base composition and codons
+
+23. [GC-biased gene conversion](23-gc-biased-gene-conversion) — Verified (mammals and birds); as a widespread force in eukaryotes and plants partly verified
+24. [Codon usage bias](24-codon-usage-bias) — Verified (selection–mutation–drift balance; translational selection in large populations); as the main force in plants partly verified
+
+### VIII. Chromosomes, sex and epigenetics
+
+25. [Centromere drive](25-centromere-drive) — Partly verified (drive in female meiosis shown in mice and monkeyflowers); as the general cause of rapid centromere evolution contested
+26. [Sex chromosomes, Y degeneration and Haldane’s rule](26-sex-chromosomes-y-degeneration-haldane) — Verified (Y degeneration; Haldane’s rule as a pattern); causes and the dominance explanation partly verified; sexual antagonism as the cause of recombination arrest contested
+27. [Dobzhansky–Muller incompatibilities](27-dobzhansky-muller-incompatibilities) — Verified (as a cause of hybrid sterility and inviability); snowball partly verified; forces behind divergence contested
+28. [Transgenerational epigenetic inheritance](28-transgenerational-epigenetic-inheritance) — Verified (epialleles in plants; small RNAs in nematodes over a few generations); lasting environmental memory and inheritance in mammals contested
+
+### IX. Genome content and complex traits
+
+29. [Pangenomes, organelle-to-nucleus transfer and horizontal gene transfer](29-pangenomes-organelle-transfer-hgt) — Verified (pangenomes; ongoing organelle-to-nucleus transfer; horizontal transfer in prokaryotes); horizontal transfer in plants and animals partly verified; adaptive versus neutral accessory genes contested; extensive transfer into the human and tardigrade genomes rejected
+30. [Missing heritability and the omnigenic model](30-missing-heritability-omnigenic) — Verified (the gap between hits and family heritability; heritability hidden in many small effects); rare variants and inflated family estimates partly verified; omnigenic core–peripheral model contested
+
+### Appendix
+
+A. [Rejected claims and common pitfalls](appendix-a-rejected-claims-pitfalls) — six rejected claims, claims kept only in a narrower form, common pitfalls across chapters, glossary and figure index
+
+## 目录
+
+### 一、遗传与群体
+
+1. [孟德尔遗传及其例外](01-mendelian-inheritance.zh) — 已验证
+2. [哈迪–温伯格定律](02-hardy-weinberg.zh) — 已验证（零模型）
+3. [分子进化中性理论](03-neutral-theory.zh) — 部分验证
+4. [近中性理论](04-nearly-neutral-theory.zh) — 部分验证
+
+### 二、谱系、分子钟与重组
+
+5. [溯祖理论](05-coalescent.zh) — 已验证（数学框架）
+6. [分子钟](06-molecular-clock.zh) — 部分验证
+7. [重组景观与连锁不平衡](07-recombination-ld.zh) — 已验证
+
+### 三、基因组中的选择
+
+8. [连锁选择与 Lewontin 悖论](08-linked-selection.zh) — 现象已验证；相对贡献有争议
+9. [硬扫荡与软扫荡](09-hard-soft-sweeps.zh) — 清除已验证；硬扫荡与软扫荡的比例有争议
+10. [遗传负荷与驯化代价](10-genetic-load-domestication.zh) — 部分验证
+11. [Muller 棘轮与有性生殖的优势](11-muller-ratchet-sex.zh) — 棘轮在不重组基因组中已验证；有性生殖的优势部分验证
+12. [渐渗与杂交物种形成](12-introgression-hybrid-speciation.zh) — 渐渗已验证；同倍体杂交物种形成部分验证
+
+### 四、适应与群体结构的经典理论
+
+13. [Fisher 基本定理与几何模型](13-fisher-fundamental-theorem-geometric-model.zh) — 基本定理已验证；几何模型部分验证
+14. [群体结构：距离隔离与转移平衡](14-population-structure.zh) — 距离隔离已验证；转移平衡有争议
+
+### 五、基因组大小与非编码 DNA
+
+15. [C 值之谜](15-c-value-enigma.zh) — 基因组大小与基因数脱钩已验证；其原因部分验证
+16. [垃圾 DNA 与 ENCODE 之争](16-junk-dna-encode.zh) — 很大的无功能部分已验证；ENCODE 80% 即功能已否定
+17. [自私 DNA 与转座子](17-selfish-dna-transposable-elements.zh) — 自私扩散已验证；经常起适应作用部分验证
+18. [漂变壁垒与突变危害假说](18-drift-barrier-mutational-hazard.zh) — 漂变壁垒部分验证；突变危害有争议
+
+### 六、重复、多倍化与剂量
+
+19. [基因重复：Ohno 与亚功能化](19-gene-duplication-ohno-subfunctionalization.zh) — 多数重复基因丢失、重复产生新基因已验证；亚功能化为主要途径部分验证
+20. [基因平衡（剂量）假说](20-gene-balance-dosage.zh) — 剂量平衡与互补保留已验证；作为一般规律部分验证
+21. [多倍化是进化死胡同吗](21-polyploidy-dead-end.zh) — 新近多倍体分化较慢部分验证；长期死胡同有争议
+22. [偏向性分级丢失与亚基因组优势](22-biased-fractionation-subgenome-dominance.zh) — 许多异源多倍化之后已验证；成因部分验证
+
+### 七、碱基组成与密码子
+
+23. [GC 偏向基因转换](23-gc-biased-gene-conversion.zh) — 哺乳动物和鸟类中已验证；作为真核生物和植物中普遍的力量部分验证
+24. [密码子使用偏好](24-codon-usage-bias.zh) — 选择–突变–漂变平衡与大群体中的翻译选择已验证；在植物中为主要力量部分验证
+
+### 八、染色体、性别与表观遗传
+
+25. [着丝粒驱动](25-centromere-drive.zh) — 雌性减数分裂中的驱动部分验证（已在小鼠和沟酸浆中证明）；作为着丝粒快速进化的普遍原因有争议
+26. [性染色体、Y 退化与 Haldane 法则](26-sex-chromosomes-y-degeneration-haldane.zh) — Y 退化与作为格局的 Haldane 法则已验证；成因与显性解释部分验证；性拮抗作为重组停止的原因有争议
+27. [Dobzhansky–Muller 不亲和](27-dobzhansky-muller-incompatibilities.zh) — 作为杂种不育和不能存活的原因已验证；雪球效应部分验证；分化背后的力量有争议
+28. [跨代表观遗传](28-transgenerational-epigenetic-inheritance.zh) — 植物表观等位基因与线虫若干代内的小 RNA 遗传已验证；持久的环境记忆和哺乳动物中的遗传有争议
+
+### 九、基因组内容与复杂性状
+
+29. [泛基因组、细胞器向核转移与水平基因转移](29-pangenomes-organelle-transfer-hgt.zh) — 泛基因组、持续的细胞器向核转移与原核生物中的水平转移已验证；植物和动物中的水平转移部分验证；附属基因是适应性的还是中性的有争议；人类和缓步动物基因组中大量水平转移的说法被否定
+30. [遗失遗传力与全基因模型](30-missing-heritability-omnigenic.zh) — 显著位点与家系遗传力之间的差距、遗传力隐藏在大量小效应中已验证；稀有变异和被高估的家系估计部分验证；全基因模型的核心–外周划分有争议
+
+### 附录
+
+A. [被否定的说法与常见误区](appendix-a-rejected-claims-pitfalls.zh) — 六个被否定的说法、只在较窄形式下保留的说法、各章常见误区、术语表和图索引

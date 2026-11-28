@@ -1,0 +1,112 @@
+<!-- This page is generated from book/INDEX.md and book/INDEX.zh.md in the Xuzhen-Li/genomics-theory-book repository after each update of main. Changes made here on the Wiki website are overwritten. Edit the index files in the repository instead. -->
+
+# Genomics Theory Book
+
+- [Home](Home)
+- [Repository](https://github.com/Xuzhen-Li/genomics-theory-book)
+
+## English
+
+### I. Inheritance and populations
+- [1. Mendelian inheritance and its exceptions](01-mendelian-inheritance)
+- [2. The Hardy–Weinberg principle](02-hardy-weinberg)
+- [3. The neutral theory of molecular evolution](03-neutral-theory)
+- [4. The nearly neutral theory](04-nearly-neutral-theory)
+
+### II. Genealogies, clocks and recombination
+- [5. The coalescent](05-coalescent)
+- [6. The molecular clock](06-molecular-clock)
+- [7. Recombination landscapes and linkage disequilibrium](07-recombination-ld)
+
+### III. Selection in the genome
+- [8. Linked selection and Lewontin’s paradox](08-linked-selection)
+- [9. Hard and soft sweeps](09-hard-soft-sweeps)
+- [10. Genetic load and the cost of domestication](10-genetic-load-domestication)
+- [11. Muller’s ratchet and the advantages of sex](11-muller-ratchet-sex)
+- [12. Introgression and hybrid speciation](12-introgression-hybrid-speciation)
+
+### IV. Classical theory of adaptation and structure
+- [13. Fisher’s fundamental theorem and geometric model](13-fisher-fundamental-theorem-geometric-model)
+- [14. Population structure: isolation by distance and shifting balance](14-population-structure)
+
+### V. Genome size and non-coding DNA
+- [15. The C-value enigma](15-c-value-enigma)
+- [16. Junk DNA and the ENCODE debate](16-junk-dna-encode)
+- [17. Selfish DNA and transposable elements](17-selfish-dna-transposable-elements)
+- [18. The drift-barrier and mutational-hazard hypotheses](18-drift-barrier-mutational-hazard)
+
+### VI. Duplication, polyploidy and dosage
+- [19. Gene duplication: Ohno and subfunctionalization](19-gene-duplication-ohno-subfunctionalization)
+- [20. The gene balance (dosage) hypothesis](20-gene-balance-dosage)
+- [21. Is polyploidy an evolutionary dead end?](21-polyploidy-dead-end)
+- [22. Biased fractionation and subgenome dominance](22-biased-fractionation-subgenome-dominance)
+
+### VII. Base composition and codons
+- [23. GC-biased gene conversion](23-gc-biased-gene-conversion)
+- [24. Codon usage bias](24-codon-usage-bias)
+
+### VIII. Chromosomes, sex and epigenetics
+- [25. Centromere drive](25-centromere-drive)
+- [26. Sex chromosomes, Y degeneration and Haldane’s rule](26-sex-chromosomes-y-degeneration-haldane)
+- [27. Dobzhansky–Muller incompatibilities](27-dobzhansky-muller-incompatibilities)
+- [28. Transgenerational epigenetic inheritance](28-transgenerational-epigenetic-inheritance)
+
+### IX. Genome content and complex traits
+- [29. Pangenomes, organelle-to-nucleus transfer and horizontal gene transfer](29-pangenomes-organelle-transfer-hgt)
+- [30. Missing heritability and the omnigenic model](30-missing-heritability-omnigenic)
+
+### Appendix
+- [A. Rejected claims and common pitfalls](appendix-a-rejected-claims-pitfalls)
+
+## 中文
+
+### 一、遗传与群体
+- [1. 孟德尔遗传及其例外](01-mendelian-inheritance.zh)
+- [2. 哈迪–温伯格定律](02-hardy-weinberg.zh)
+- [3. 分子进化中性理论](03-neutral-theory.zh)
+- [4. 近中性理论](04-nearly-neutral-theory.zh)
+
+### 二、谱系、分子钟与重组
+- [5. 溯祖理论](05-coalescent.zh)
+- [6. 分子钟](06-molecular-clock.zh)
+- [7. 重组景观与连锁不平衡](07-recombination-ld.zh)
+
+### 三、基因组中的选择
+- [8. 连锁选择与 Lewontin 悖论](08-linked-selection.zh)
+- [9. 硬扫荡与软扫荡](09-hard-soft-sweeps.zh)
+- [10. 遗传负荷与驯化代价](10-genetic-load-domestication.zh)
+- [11. Muller 棘轮与有性生殖的优势](11-muller-ratchet-sex.zh)
+- [12. 渐渗与杂交物种形成](12-introgression-hybrid-speciation.zh)
+
+### 四、适应与群体结构的经典理论
+- [13. Fisher 基本定理与几何模型](13-fisher-fundamental-theorem-geometric-model.zh)
+- [14. 群体结构：距离隔离与转移平衡](14-population-structure.zh)
+
+### 五、基因组大小与非编码 DNA
+- [15. C 值之谜](15-c-value-enigma.zh)
+- [16. 垃圾 DNA 与 ENCODE 之争](16-junk-dna-encode.zh)
+- [17. 自私 DNA 与转座子](17-selfish-dna-transposable-elements.zh)
+- [18. 漂变壁垒与突变危害假说](18-drift-barrier-mutational-hazard.zh)
+
+### 六、重复、多倍化与剂量
+- [19. 基因重复：Ohno 与亚功能化](19-gene-duplication-ohno-subfunctionalization.zh)
+- [20. 基因平衡（剂量）假说](20-gene-balance-dosage.zh)
+- [21. 多倍化是进化死胡同吗](21-polyploidy-dead-end.zh)
+- [22. 偏向性分级丢失与亚基因组优势](22-biased-fractionation-subgenome-dominance.zh)
+
+### 七、碱基组成与密码子
+- [23. GC 偏向基因转换](23-gc-biased-gene-conversion.zh)
+- [24. 密码子使用偏好](24-codon-usage-bias.zh)
+
+### 八、染色体、性别与表观遗传
+- [25. 着丝粒驱动](25-centromere-drive.zh)
+- [26. 性染色体、Y 退化与 Haldane 法则](26-sex-chromosomes-y-degeneration-haldane.zh)
+- [27. Dobzhansky–Muller 不亲和](27-dobzhansky-muller-incompatibilities.zh)
+- [28. 跨代表观遗传](28-transgenerational-epigenetic-inheritance.zh)
+
+### 九、基因组内容与复杂性状
+- [29. 泛基因组、细胞器向核转移与水平基因转移](29-pangenomes-organelle-transfer-hgt.zh)
+- [30. 遗失遗传力与全基因模型](30-missing-heritability-omnigenic.zh)
+
+### 附录
+- [A. 被否定的说法与常见误区](appendix-a-rejected-claims-pitfalls.zh)
