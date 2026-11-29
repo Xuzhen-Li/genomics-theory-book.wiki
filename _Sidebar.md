@@ -58,6 +58,7 @@
 
 ### Appendix
 - [A. Rejected claims and common pitfalls](appendix-a-rejected-claims-pitfalls)
+- [B. Methods: distances, gene flow and the frequency spectrum](appendix-b-methods-distances-gene-flow-frequency-spectrum)
 
 ## 中文
 
@@ -112,3 +113,4 @@
 
 ### 附录
 - [A. 被否定的说法与常见误区](appendix-a-rejected-claims-pitfalls.zh)
+- [B. 方法：距离、基因流与频率谱](appendix-b-methods-distances-gene-flow-frequency-spectrum.zh)

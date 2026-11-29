@@ -79,6 +79,7 @@ English contents are first; the Chinese contents follow.
 ### Appendix
 
 A. [Rejected claims and common pitfalls](appendix-a-rejected-claims-pitfalls) — six rejected claims, claims kept only in a narrower form, common pitfalls across chapters, glossary and figure index
+B. [Methods: distances, gene flow and the frequency spectrum](appendix-b-methods-distances-gene-flow-frequency-spectrum) — fifteen methods: models of allele number and drift, measures of diversity and distance, estimators of differentiation and gene flow, and two neutrality tests
 
 ## 目录
 
@@ -143,3 +144,4 @@ A. [Rejected claims and common pitfalls](appendix-a-rejected-claims-pitfalls) �
 ### 附录
 
 A. [被否定的说法与常见误区](appendix-a-rejected-claims-pitfalls.zh) — 六个被否定的说法、只在较窄形式下保留的说法、各章常见误区、术语表和图索引
+B. [方法：距离、基因流与频率谱](appendix-b-methods-distances-gene-flow-frequency-spectrum.zh) — 十五种方法：等位基因数目与漂变的模型、多样性与距离的度量、分化与基因流的估计量，以及两个中性检验
