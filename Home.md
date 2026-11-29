@@ -38,6 +38,7 @@ English contents are first; the Chinese contents follow.
 10. [Genetic load and the cost of domestication](10-genetic-load-domestication) — Partly verified
 11. [Muller’s ratchet and the advantages of sex](11-muller-ratchet-sex) — Verified (ratchet in non-recombining genomes); advantages of sex partly verified
 12. [Introgression and hybrid speciation](12-introgression-hybrid-speciation) — Verified (introgression); homoploid hybrid speciation partly verified
+12b. [Clines, tension zones and barriers to gene flow](12b-clines-tension-zones-gene-flow-barriers) — Verified (clines as a mathematical description); tension zones, barriers and reinforcement partly verified
 
 ### IV. Classical theory of adaptation and structure
 
@@ -101,6 +102,7 @@ A. [Rejected claims and common pitfalls](appendix-a-rejected-claims-pitfalls) �
 10. [遗传负荷与驯化代价](10-genetic-load-domestication.zh) — 部分验证
 11. [Muller 棘轮与有性生殖的优势](11-muller-ratchet-sex.zh) — 棘轮在不重组基因组中已验证；有性生殖的优势部分验证
 12. [渐渗与杂交物种形成](12-introgression-hybrid-speciation.zh) — 渐渗已验证；同倍体杂交物种形成部分验证
+12b. [渐变群、张力带与基因流屏障](12b-clines-tension-zones-gene-flow-barriers.zh) — 渐变群作为数学描述已验证；张力带、屏障与强化部分验证
 
 ### 四、适应与群体结构的经典理论
 

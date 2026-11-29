@@ -24,6 +24,7 @@
 - [10. Genetic load and the cost of domestication](10-genetic-load-domestication)
 - [11. Muller’s ratchet and the advantages of sex](11-muller-ratchet-sex)
 - [12. Introgression and hybrid speciation](12-introgression-hybrid-speciation)
+- [12b. Clines, tension zones and barriers to gene flow](12b-clines-tension-zones-gene-flow-barriers)
 
 ### IV. Classical theory of adaptation and structure
 - [13. Fisher’s fundamental theorem and geometric model](13-fisher-fundamental-theorem-geometric-model)
@@ -77,6 +78,7 @@
 - [10. 遗传负荷与驯化代价](10-genetic-load-domestication.zh)
 - [11. Muller 棘轮与有性生殖的优势](11-muller-ratchet-sex.zh)
 - [12. 渐渗与杂交物种形成](12-introgression-hybrid-speciation.zh)
+- [12b. 渐变群、张力带与基因流屏障](12b-clines-tension-zones-gene-flow-barriers.zh)
 
 ### 四、适应与群体结构的经典理论
 - [13. Fisher 基本定理与几何模型](13-fisher-fundamental-theorem-geometric-model.zh)
