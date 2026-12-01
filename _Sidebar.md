@@ -56,6 +56,9 @@
 - [29. Pangenomes, organelle-to-nucleus transfer and horizontal gene transfer](29-pangenomes-organelle-transfer-hgt)
 - [30. Missing heritability and the omnigenic model](30-missing-heritability-omnigenic)
 
+### X. Quantitative genetics, fitness landscapes and the dynamics of adaptation
+- [31. Quantitative genetics and the response to selection](31-quantitative-genetics-response-to-selection)
+
 ### Appendix
 - [A. Rejected claims and common pitfalls](appendix-a-rejected-claims-pitfalls)
 - [B. Methods: distances, gene flow and the frequency spectrum](appendix-b-methods-distances-gene-flow-frequency-spectrum)
@@ -110,6 +113,9 @@
 ### 九、基因组内容与复杂性状
 - [29. 泛基因组、细胞器向核转移与水平基因转移](29-pangenomes-organelle-transfer-hgt.zh)
 - [30. 遗失遗传力与全基因模型](30-missing-heritability-omnigenic.zh)
+
+### 十、数量遗传、适合度景观与适应动态
+- [31. 数量遗传学与选择响应](31-quantitative-genetics-response-to-selection.zh)
 
 ### 附录
 - [A. 被否定的说法与常见误区](appendix-a-rejected-claims-pitfalls.zh)
