@@ -59,6 +59,7 @@
 ### X. Quantitative genetics, fitness landscapes and the dynamics of adaptation
 - [31. Quantitative genetics and the response to selection](31-quantitative-genetics-response-to-selection)
 - [41. Fitness landscapes, epistasis and the predictability of evolution](41-fitness-landscapes-epistasis-predictability)
+- [42. Watching evolution in time: experimental evolution, time series and ancient DNA](42-experimental-evolution-time-series-ancient-dna)
 
 ### XI. Populations in space, ecology and eco-evolutionary dynamics
 - [32. Colonisation, range expansion and metapopulations](32-colonisation-range-expansion-metapopulations)
@@ -121,6 +122,7 @@
 ### 十、数量遗传、适合度景观与适应动态
 - [31. 数量遗传学与选择响应](31-quantitative-genetics-response-to-selection.zh)
 - [41. 适合度景观、上位性与进化的可预测性](41-fitness-landscapes-epistasis-predictability.zh)
+- [42. 观察进化的时间过程：实验进化、时间序列与古 DNA](42-experimental-evolution-time-series-ancient-dna.zh)
 
 ### 十一、空间中的群体、生态与生态—进化动态
 - [32. 定殖、范围扩张与集合种群](32-colonisation-range-expansion-metapopulations.zh)

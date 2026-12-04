@@ -80,6 +80,7 @@ English contents are first; the Chinese contents follow.
 
 31. [Quantitative genetics and the response to selection](31-quantitative-genetics-response-to-selection) — Partly verified (evolution by natural selection; multivariate selection response as a short-term framework; long-term multivariate prediction); Verified (Price equation as a mathematical identity)
 41. [Fitness landscapes, epistasis and the predictability of evolution](41-fitness-landscapes-epistasis-predictability) — Verified (diminishing-returns epistasis); Partly verified (sign epistasis restricting accessible paths; repeatability of adaptation)
+42. [Watching evolution in time: experimental evolution, time series and ancient DNA](42-experimental-evolution-time-series-ancient-dna) — Verified (time series separating selection from drift; evolve-and-resequence laboratory responses); Contested (detecting human polygenic adaptation)
 
 ### XI. Populations in space, ecology and eco-evolutionary dynamics
 
@@ -154,6 +155,7 @@ B. [Methods: distances, gene flow and the frequency spectrum](appendix-b-methods
 
 31. [数量遗传学与选择响应](31-quantitative-genetics-response-to-selection.zh) — 自然选择进化、作为短期框架的多元选择响应、长期多元预测部分验证；Price 方程已验证（数学恒等式）
 41. [适合度景观、上位性与进化的可预测性](41-fitness-landscapes-epistasis-predictability.zh) — 收益递减上位性已验证；符号上位性限制可进入路径与适应的重复性部分验证
+42. [观察进化的时间过程：实验进化、时间序列与古 DNA](42-experimental-evolution-time-series-ancient-dna.zh) — 时间序列区分选择与漂变、进化再测序的实验室响应已验证；人类多基因适应的检测有争议
 
 ### 十一、空间中的群体、生态与生态—进化动态
 
