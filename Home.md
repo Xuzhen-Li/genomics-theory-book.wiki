@@ -79,6 +79,7 @@ English contents are first; the Chinese contents follow.
 ### X. Quantitative genetics, fitness landscapes and the dynamics of adaptation
 
 31. [Quantitative genetics and the response to selection](31-quantitative-genetics-response-to-selection) — Partly verified (evolution by natural selection; multivariate selection response as a short-term framework; long-term multivariate prediction); Verified (Price equation as a mathematical identity)
+41. [Fitness landscapes, epistasis and the predictability of evolution](41-fitness-landscapes-epistasis-predictability) — Verified (diminishing-returns epistasis); sign epistasis restricting accessible paths and the repeatability of adaptation partly verified
 
 ### XI. Populations in space, ecology and eco-evolutionary dynamics
 
@@ -152,6 +153,7 @@ B. [Methods: distances, gene flow and the frequency spectrum](appendix-b-methods
 ### 十、数量遗传、适合度景观与适应动态
 
 31. [数量遗传学与选择响应](31-quantitative-genetics-response-to-selection.zh) — 自然选择进化、作为短期框架的多元选择响应、长期多元预测部分验证；Price 方程已验证（数学恒等式）
+41. [适合度景观、上位性与进化的可预测性](41-fitness-landscapes-epistasis-predictability.zh) — 收益递减上位性已验证；符号上位性限制可进入路径与适应的重复性部分验证
 
 ### 十一、空间中的群体、生态与生态—进化动态
 
