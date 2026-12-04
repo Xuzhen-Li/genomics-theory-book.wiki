@@ -79,7 +79,7 @@ English contents are first; the Chinese contents follow.
 ### X. Quantitative genetics, fitness landscapes and the dynamics of adaptation
 
 31. [Quantitative genetics and the response to selection](31-quantitative-genetics-response-to-selection) — Partly verified (evolution by natural selection; multivariate selection response as a short-term framework; long-term multivariate prediction); Verified (Price equation as a mathematical identity)
-41. [Fitness landscapes, epistasis and the predictability of evolution](41-fitness-landscapes-epistasis-predictability) — Verified (diminishing-returns epistasis); sign epistasis restricting accessible paths and the repeatability of adaptation partly verified
+41. [Fitness landscapes, epistasis and the predictability of evolution](41-fitness-landscapes-epistasis-predictability) — Verified (diminishing-returns epistasis); Partly verified (sign epistasis restricting accessible paths; repeatability of adaptation)
 
 ### XI. Populations in space, ecology and eco-evolutionary dynamics
 
