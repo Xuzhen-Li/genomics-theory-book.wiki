@@ -80,6 +80,10 @@ English contents are first; the Chinese contents follow.
 
 31. [Quantitative genetics and the response to selection](31-quantitative-genetics-response-to-selection) — Partly verified (evolution by natural selection; multivariate selection response as a short-term framework; long-term multivariate prediction); Verified (Price equation as a mathematical identity)
 
+### XI. Populations in space, ecology and eco-evolutionary dynamics
+
+32. [Colonisation, range expansion and metapopulations](32-colonisation-range-expansion-metapopulations) — Partly verified (allele surfing and range expansion; metapopulation theory; Baker’s law of self-compatible colonisation)
+
 ### Appendix
 
 A. [Rejected claims and common pitfalls](appendix-a-rejected-claims-pitfalls) — six rejected claims, claims kept only in a narrower form, common pitfalls across chapters, glossary and figure index
@@ -148,6 +152,10 @@ B. [Methods: distances, gene flow and the frequency spectrum](appendix-b-methods
 ### 十、数量遗传、适合度景观与适应动态
 
 31. [数量遗传学与选择响应](31-quantitative-genetics-response-to-selection.zh) — 自然选择进化、作为短期框架的多元选择响应、长期多元预测部分验证；Price 方程已验证（数学恒等式）
+
+### 十一、空间中的群体、生态与生态—进化动态
+
+32. [定殖、范围扩张与集合种群](32-colonisation-range-expansion-metapopulations.zh) — 等位基因冲浪与范围扩张、集合种群理论、Baker 自交亲和定殖定律部分验证
 
 ### 附录
 
