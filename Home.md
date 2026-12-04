@@ -86,6 +86,10 @@ English contents are first; the Chinese contents follow.
 
 32. [Colonisation, range expansion and metapopulations](32-colonisation-range-expansion-metapopulations) — Partly verified (allele surfing and range expansion; metapopulation theory; Baker’s law of self-compatible colonisation)
 
+### XVIII. Genomes in the long-read and machine-learning era
+
+60. [Complete genomes and structural variation](60-complete-genomes-structural-variation) — Verified (structural variants common and often large; repeats and centromeres evolving fast); Partly verified (graph pangenomes removing reference bias)
+
 ### Appendix
 
 A. [Rejected claims and common pitfalls](appendix-a-rejected-claims-pitfalls) — six rejected claims, claims kept only in a narrower form, common pitfalls across chapters, glossary and figure index
@@ -160,6 +164,10 @@ B. [Methods: distances, gene flow and the frequency spectrum](appendix-b-methods
 ### 十一、空间中的群体、生态与生态—进化动态
 
 32. [定殖、范围扩张与集合种群](32-colonisation-range-expansion-metapopulations.zh) — 等位基因冲浪与范围扩张、集合种群理论、Baker 自交亲和定殖定律部分验证
+
+### 十八、长读长与机器学习时代的基因组
+
+60. [完整基因组与结构变异](60-complete-genomes-structural-variation.zh) — 结构变异常见且往往很大、重复序列和着丝粒进化迅速已验证；图泛基因组消除参考偏倚部分验证
 
 ### 附录
 

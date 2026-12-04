@@ -64,6 +64,9 @@
 ### XI. Populations in space, ecology and eco-evolutionary dynamics
 - [32. Colonisation, range expansion and metapopulations](32-colonisation-range-expansion-metapopulations)
 
+### XVIII. Genomes in the long-read and machine-learning era
+- [60. Complete genomes and structural variation](60-complete-genomes-structural-variation)
+
 ### Appendix
 - [A. Rejected claims and common pitfalls](appendix-a-rejected-claims-pitfalls)
 - [B. Methods: distances, gene flow and the frequency spectrum](appendix-b-methods-distances-gene-flow-frequency-spectrum)
@@ -126,6 +129,9 @@
 
 ### 十一、空间中的群体、生态与生态—进化动态
 - [32. 定殖、范围扩张与集合种群](32-colonisation-range-expansion-metapopulations.zh)
+
+### 十八、长读长与机器学习时代的基因组
+- [60. 完整基因组与结构变异](60-complete-genomes-structural-variation.zh)
 
 ### 附录
 - [A. 被否定的说法与常见误区](appendix-a-rejected-claims-pitfalls.zh)
