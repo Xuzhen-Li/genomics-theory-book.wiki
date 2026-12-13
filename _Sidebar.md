@@ -64,6 +64,9 @@
 ### XI. Populations in space, ecology and eco-evolutionary dynamics
 - [32. Colonisation, range expansion and metapopulations](32-colonisation-range-expansion-metapopulations)
 
+### XIII. Regulation, development and form
+- [50. Plant development and plant-specific innovations](50-plant-development-plant-specific-innovations)
+
 ### XVIII. Genomes in the long-read and machine-learning era
 - [60. Complete genomes and structural variation](60-complete-genomes-structural-variation)
 
@@ -129,6 +132,9 @@
 
 ### 十一、空间中的群体、生态与生态—进化动态
 - [32. 定殖、范围扩张与集合种群](32-colonisation-range-expansion-metapopulations.zh)
+
+### 十三、调控、发育与形态
+- [50. 植物发育与植物特有的创新](50-plant-development-plant-specific-innovations.zh)
 
 ### 十八、长读长与机器学习时代的基因组
 - [60. 完整基因组与结构变异](60-complete-genomes-structural-variation.zh)

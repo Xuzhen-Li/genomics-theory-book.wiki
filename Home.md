@@ -86,6 +86,10 @@ English contents are first; the Chinese contents follow.
 
 32. [Colonisation, range expansion and metapopulations](32-colonisation-range-expansion-metapopulations) — Partly verified (allele surfing and range expansion; metapopulation theory; Baker’s law of self-compatible colonisation)
 
+### XIII. Regulation, development and form
+
+50. [Plant development and plant-specific innovations](50-plant-development-plant-specific-innovations) — Partly verified (auxin transport and mechanics producing phyllotaxis; C4 photosynthesis evolving in recurrent steps); Verified (flowering as an integrated decision, with epigenetic memory of winter at FLC, in *Arabidopsis thaliana*)
+
 ### XVIII. Genomes in the long-read and machine-learning era
 
 60. [Complete genomes and structural variation](60-complete-genomes-structural-variation) — Verified (structural variants common and often large; repeats and centromeres evolving fast); Partly verified (graph pangenomes removing reference bias)
@@ -164,6 +168,10 @@ B. [Methods: distances, gene flow and the frequency spectrum](appendix-b-methods
 ### 十一、空间中的群体、生态与生态—进化动态
 
 32. [定殖、范围扩张与集合种群](32-colonisation-range-expansion-metapopulations.zh) — 等位基因冲浪与范围扩张、集合种群理论、Baker 自交亲和定殖定律部分验证
+
+### 十三、调控、发育与形态
+
+50. [植物发育与植物特有的创新](50-plant-development-plant-specific-innovations.zh) — 生长素运输和力学产生叶序、C4 光合作用经重复的步骤进化部分验证；开花是综合决策、在 FLC 位点具有冬季的表观遗传记忆已验证（在 *Arabidopsis thaliana* 中）
 
 ### 十八、长读长与机器学习时代的基因组
 
