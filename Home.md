@@ -93,6 +93,7 @@ English contents are first; the Chinese contents follow.
 ### XVIII. Genomes in the long-read and machine-learning era
 
 60. [Complete genomes and structural variation](60-complete-genomes-structural-variation) — Verified (structural variants common and often large; repeats and centromeres evolving fast); Partly verified (graph pangenomes removing reference bias)
+61. [Genealogies at scale, machine learning and protein evolution](61-genealogies-at-scale-machine-learning-protein-evolution) — Partly verified (whole-genome genealogies for thousands of genomes; supervised learning compared with summary statistics); Contested (deep models capturing causal regulatory logic)
 
 ### Appendix
 
@@ -176,6 +177,7 @@ B. [Methods: distances, gene flow and the frequency spectrum](appendix-b-methods
 ### 十八、长读长与机器学习时代的基因组
 
 60. [完整基因组与结构变异](60-complete-genomes-structural-variation.zh) — 结构变异常见且往往很大、重复序列和着丝粒进化迅速已验证；图泛基因组消除参考偏倚部分验证
+61. [大规模谱系、机器学习与蛋白进化](61-genealogies-at-scale-machine-learning-protein-evolution.zh) — 数千个基因组的全基因组谱系、与基于汇总统计量的方法相比的监督学习部分验证；深度模型捕捉因果调控逻辑有争议
 
 ### 附录
 

@@ -69,6 +69,7 @@
 
 ### XVIII. Genomes in the long-read and machine-learning era
 - [60. Complete genomes and structural variation](60-complete-genomes-structural-variation)
+- [61. Genealogies at scale, machine learning and protein evolution](61-genealogies-at-scale-machine-learning-protein-evolution)
 
 ### Appendix
 - [A. Rejected claims and common pitfalls](appendix-a-rejected-claims-pitfalls)
@@ -138,6 +139,7 @@
 
 ### 十八、长读长与机器学习时代的基因组
 - [60. 完整基因组与结构变异](60-complete-genomes-structural-variation.zh)
+- [61. 大规模谱系、机器学习与蛋白进化](61-genealogies-at-scale-machine-learning-protein-evolution.zh)
 
 ### 附录
 - [A. 被否定的说法与常见误区](appendix-a-rejected-claims-pitfalls.zh)
