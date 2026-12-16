@@ -90,6 +90,7 @@ English contents are first; the Chinese contents follow.
 ### XII. Social evolution, coevolution and immunity
 
 33. [Coevolution, the Red Queen and plant–pathogen arms races](33-coevolution-red-queen-plant-pathogen-arms-races) — Verified (direct tests of rapid reciprocal host–parasite adaptation); Partly verified (pathogens maintaining diversity at plant resistance genes); Contested (coevolution with parasites maintaining sex)
+34. [Clonal selection and innate recognition: somatic evolution of immune receptors](34-clonal-selection-innate-recognition-immune-receptors) — Verified (somatic diversification and clonal selection of lymphocyte receptors; transposon origin of jawed-vertebrate RAG recombinase; germline-encoded pattern recognition of conserved microbial features)
 
 ### XIII. Regulation, development and form
 
@@ -179,6 +180,7 @@ B. [Methods: distances, gene flow and the frequency spectrum](appendix-b-methods
 ### 十二、社会进化、协同进化与免疫
 
 33. [协同进化、红皇后与植物—病原体军备竞赛](33-coevolution-red-queen-plant-pathogen-arms-races.zh) — 快速的宿主—寄生虫相互适应的直接检验已验证；病原体维持植物抗性基因多样性部分验证；与寄生虫的协同进化维持有性生殖有争议
+34. [克隆选择与先天识别：免疫受体的体细胞进化](34-clonal-selection-innate-recognition-immune-receptors.zh) — 淋巴细胞受体的体细胞多样化与克隆选择、有颌脊椎动物 RAG 重组酶的转座子起源、对保守微生物特征的胚系编码模式识别已验证
 
 ### 十三、调控、发育与形态
 

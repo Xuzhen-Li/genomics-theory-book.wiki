@@ -67,6 +67,7 @@
 
 ### XII. Social evolution, coevolution and immunity
 - [33. Coevolution, the Red Queen and plant–pathogen arms races](33-coevolution-red-queen-plant-pathogen-arms-races)
+- [34. Clonal selection and innate recognition: somatic evolution of immune receptors](34-clonal-selection-innate-recognition-immune-receptors)
 
 ### XIII. Regulation, development and form
 - [50. Plant development and plant-specific innovations](50-plant-development-plant-specific-innovations)
@@ -141,6 +142,7 @@
 
 ### 十二、社会进化、协同进化与免疫
 - [33. 协同进化、红皇后与植物—病原体军备竞赛](33-coevolution-red-queen-plant-pathogen-arms-races.zh)
+- [34. 克隆选择与先天识别：免疫受体的体细胞进化](34-clonal-selection-innate-recognition-immune-receptors.zh)
 
 ### 十三、调控、发育与形态
 - [50. 植物发育与植物特有的创新](50-plant-development-plant-specific-innovations.zh)
