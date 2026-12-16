@@ -87,6 +87,10 @@ English contents are first; the Chinese contents follow.
 32. [Colonisation, range expansion and metapopulations](32-colonisation-range-expansion-metapopulations) — Partly verified (allele surfing and range expansion; metapopulation theory; Baker’s law of self-compatible colonisation)
 43. [Local adaptation, climate and evolutionary rescue](43-local-adaptation-climate-evolutionary-rescue) — Verified (local adaptation shown by reciprocal transplants and common gardens); Partly verified (evolutionary rescue; genomic offset predicting maladaptation to new climates)
 
+### XII. Social evolution, coevolution and immunity
+
+33. [Coevolution, the Red Queen and plant–pathogen arms races](33-coevolution-red-queen-plant-pathogen-arms-races) — Verified (direct tests of rapid reciprocal host–parasite adaptation); Partly verified (pathogens maintaining diversity at plant resistance genes); Contested (coevolution with parasites maintaining sex)
+
 ### XIII. Regulation, development and form
 
 50. [Plant development and plant-specific innovations](50-plant-development-plant-specific-innovations) — Partly verified (auxin transport and mechanics producing phyllotaxis; C4 photosynthesis evolving in recurrent steps); Verified (flowering as an integrated decision, with epigenetic memory of winter at FLC, in *Arabidopsis thaliana*)
@@ -171,6 +175,10 @@ B. [Methods: distances, gene flow and the frequency spectrum](appendix-b-methods
 
 32. [定殖、范围扩张与集合种群](32-colonisation-range-expansion-metapopulations.zh) — 等位基因冲浪与范围扩张、集合种群理论、Baker 自交亲和定殖定律部分验证
 43. [局部适应、气候与进化拯救](43-local-adaptation-climate-evolutionary-rescue.zh) — 互惠移植和同质园显示的局部适应已验证；进化拯救、基因组偏移预测对新气候的失适应部分验证
+
+### 十二、社会进化、协同进化与免疫
+
+33. [协同进化、红皇后与植物—病原体军备竞赛](33-coevolution-red-queen-plant-pathogen-arms-races.zh) — 快速的宿主—寄生虫相互适应的直接检验已验证；病原体维持植物抗性基因多样性部分验证；与寄生虫的协同进化维持有性生殖有争议
 
 ### 十三、调控、发育与形态
 

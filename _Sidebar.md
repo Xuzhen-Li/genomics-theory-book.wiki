@@ -65,6 +65,9 @@
 - [32. Colonisation, range expansion and metapopulations](32-colonisation-range-expansion-metapopulations)
 - [43. Local adaptation, climate and evolutionary rescue](43-local-adaptation-climate-evolutionary-rescue)
 
+### XII. Social evolution, coevolution and immunity
+- [33. Coevolution, the Red Queen and plant–pathogen arms races](33-coevolution-red-queen-plant-pathogen-arms-races)
+
 ### XIII. Regulation, development and form
 - [50. Plant development and plant-specific innovations](50-plant-development-plant-specific-innovations)
 
@@ -135,6 +138,9 @@
 ### 十一、空间中的群体、生态与生态—进化动态
 - [32. 定殖、范围扩张与集合种群](32-colonisation-range-expansion-metapopulations.zh)
 - [43. 局部适应、气候与进化拯救](43-local-adaptation-climate-evolutionary-rescue.zh)
+
+### 十二、社会进化、协同进化与免疫
+- [33. 协同进化、红皇后与植物—病原体军备竞赛](33-coevolution-red-queen-plant-pathogen-arms-races.zh)
 
 ### 十三、调控、发育与形态
 - [50. 植物发育与植物特有的创新](50-plant-development-plant-specific-innovations.zh)
