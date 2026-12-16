@@ -85,6 +85,7 @@ English contents are first; the Chinese contents follow.
 ### XI. Populations in space, ecology and eco-evolutionary dynamics
 
 32. [Colonisation, range expansion and metapopulations](32-colonisation-range-expansion-metapopulations) — Partly verified (allele surfing and range expansion; metapopulation theory; Baker’s law of self-compatible colonisation)
+43. [Local adaptation, climate and evolutionary rescue](43-local-adaptation-climate-evolutionary-rescue) — Verified (local adaptation shown by reciprocal transplants and common gardens); Partly verified (evolutionary rescue; genomic offset predicting maladaptation to new climates)
 
 ### XIII. Regulation, development and form
 
@@ -169,6 +170,7 @@ B. [Methods: distances, gene flow and the frequency spectrum](appendix-b-methods
 ### 十一、空间中的群体、生态与生态—进化动态
 
 32. [定殖、范围扩张与集合种群](32-colonisation-range-expansion-metapopulations.zh) — 等位基因冲浪与范围扩张、集合种群理论、Baker 自交亲和定殖定律部分验证
+43. [局部适应、气候与进化拯救](43-local-adaptation-climate-evolutionary-rescue.zh) — 互惠移植和同质园显示的局部适应已验证；进化拯救、基因组偏移预测对新气候的失适应部分验证
 
 ### 十三、调控、发育与形态
 
