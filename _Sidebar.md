@@ -73,6 +73,9 @@
 - [35. Gene regulation theory: the operon, the central dogma and regulatory networks](35-gene-regulation-theory-operon-central-dogma-regulatory-networks)
 - [50. Plant development and plant-specific innovations](50-plant-development-plant-specific-innovations)
 
+### XIV. Origins, major transitions and the evolution of complexity
+- [39. The RNA world, quasispecies and the origin of the genetic code](39-rna-world-quasispecies-genetic-code-origin)
+
 ### XVIII. Genomes in the long-read and machine-learning era
 - [60. Complete genomes and structural variation](60-complete-genomes-structural-variation)
 - [61. Genealogies at scale, machine learning and protein evolution](61-genealogies-at-scale-machine-learning-protein-evolution)
@@ -148,6 +151,9 @@
 ### 十三、调控、发育与形态
 - [35. 基因调控理论：操纵子、中心法则与调控网络](35-gene-regulation-theory-operon-central-dogma-regulatory-networks.zh)
 - [50. 植物发育与植物特有的创新](50-plant-development-plant-specific-innovations.zh)
+
+### 十四、起源、大转变与复杂性的进化
+- [39. RNA 世界、准种与遗传密码的起源](39-rna-world-quasispecies-genetic-code-origin.zh)
 
 ### 十八、长读长与机器学习时代的基因组
 - [60. 完整基因组与结构变异](60-complete-genomes-structural-variation.zh)

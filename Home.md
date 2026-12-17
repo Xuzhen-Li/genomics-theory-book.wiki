@@ -97,6 +97,10 @@ English contents are first; the Chinese contents follow.
 35. [Gene regulation theory: the operon, the central dogma and regulatory networks](35-gene-regulation-theory-operon-central-dogma-regulatory-networks) — Verified (repressor–operator control of the lac operon in *Escherichia coli*, and sequence-specific transcription-factor binding in eukaryotes); Partly verified (translation and mRNA–protein coupling; reverse transcription and the absence of protein-to-nucleic-acid sequence flow lack direct experimental tests among the cited studies); Partly verified (combinatorial lac control and synthetic circuits; network motifs rest mainly on statistical surveys, and eukaryotic distal enhancer logic remains poorly predicted)
 50. [Plant development and plant-specific innovations](50-plant-development-plant-specific-innovations) — Partly verified (auxin transport and mechanics producing phyllotaxis; C4 photosynthesis evolving in recurrent steps); Verified (flowering as an integrated decision, with epigenetic memory of winter at FLC, in *Arabidopsis thaliana*)
 
+### XIV. Origins, major transitions and the evolution of complexity
+
+39. [The RNA world, quasispecies and the origin of the genetic code](39-rna-world-quasispecies-genetic-code-origin) — Partly verified (ribozyme-catalysed RNA polymerisation and an RNA peptidyl transferase; autonomous self-replication remains unachieved and RNA-first origins unresolved); Verified (quasispecies effects or fitness loss in poliovirus, coxsackievirus B3, alphaviruses and ExoN-deficient coronaviruses; theory separates lethal mutagenesis from error catastrophe); Partly verified (non-random single-base error tolerance; optimality is contested and its route remains open)
+
 ### XVIII. Genomes in the long-read and machine-learning era
 
 60. [Complete genomes and structural variation](60-complete-genomes-structural-variation) — Verified (structural variants common and often large; repeats and centromeres evolving fast); Partly verified (graph pangenomes removing reference bias)
@@ -187,6 +191,10 @@ B. [Methods: distances, gene flow and the frequency spectrum](appendix-b-methods
 
 35. [基因调控理论：操纵子、中心法则与调控网络](35-gene-regulation-theory-operon-central-dogma-regulatory-networks.zh) — Escherichia coli 中 lac 操纵子的阻遏物–操纵基因控制以及真核生物中序列特异性的转录因子结合已验证；翻译与 mRNA–蛋白质耦合部分验证，逆转录以及蛋白质向核酸不存在序列信息流动在所引研究中缺乏直接实验检验；组合式 lac 调控与合成电路部分验证，网络模体主要基于统计调查，且真核生物远端增强子逻辑的预测仍然较差
 50. [植物发育与植物特有的创新](50-plant-development-plant-specific-innovations.zh) — 生长素运输和力学产生叶序、C4 光合作用经重复的步骤进化部分验证；开花是综合决策、在 FLC 位点具有冬季的表观遗传记忆已验证（在 *Arabidopsis thaliana* 中）
+
+### 十四、起源、大转变与复杂性的进化
+
+39. [RNA 世界、准种与遗传密码的起源](39-rna-world-quasispecies-genetic-code-origin.zh) — 核酶催化的 RNA 聚合与 RNA 肽基转移酶部分验证，自主自我复制仍未实现，且 RNA 优先起源尚未解决；脊髓灰质炎病毒、柯萨奇病毒 B3、甲病毒和 ExoN 缺陷型冠状病毒中的准种效应或适合度损失已验证，尽管理论将致死诱变与误差灾变区分开来；非随机的单碱基误差耐受性部分验证，最优性有争议且其路径仍未确定
 
 ### 十八、长读长与机器学习时代的基因组
 
