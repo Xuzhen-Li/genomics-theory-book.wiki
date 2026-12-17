@@ -95,6 +95,7 @@ English contents are first; the Chinese contents follow.
 ### XIII. Regulation, development and form
 
 35. [Gene regulation theory: the operon, the central dogma and regulatory networks](35-gene-regulation-theory-operon-central-dogma-regulatory-networks) — Verified (repressor–operator control of the lac operon in *Escherichia coli*, and sequence-specific transcription-factor binding in eukaryotes); Partly verified (translation and mRNA–protein coupling; reverse transcription and the absence of protein-to-nucleic-acid sequence flow lack direct experimental tests among the cited studies); Partly verified (combinatorial lac control and synthetic circuits; network motifs rest mainly on statistical surveys, and eukaryotic distal enhancer logic remains poorly predicted)
+36. [Evolution of regulation and form: cis-regulatory change, deep homology and the hourglass model](36-evolution-of-regulation-and-form-cis-regulatory-deep-homology-hourglass) — Contested (cis-regulatory mutations alter fly and stickleback morphology and outnumber coding changes above the species level in one survey, yet coding changes also alter morphology and predominance is disputed); Verified (functional tests in fly, mouse, squid and zebrafish find conserved regulatory genes and enhancers acting in non-homologous eyes and appendages, though conserved networks do not imply homologous nerve cords); Partly verified (mid-embryonic transcriptomic or enhancer conservation appears in animals and plants, whereas vertebrate morphology, multi-trait analyses and phylogenetic critiques challenge universality)
 50. [Plant development and plant-specific innovations](50-plant-development-plant-specific-innovations) — Partly verified (auxin transport and mechanics producing phyllotaxis; C4 photosynthesis evolving in recurrent steps); Verified (flowering as an integrated decision, with epigenetic memory of winter at FLC, in *Arabidopsis thaliana*)
 
 ### XIV. Origins, major transitions and the evolution of complexity
@@ -190,6 +191,7 @@ B. [Methods: distances, gene flow and the frequency spectrum](appendix-b-methods
 ### 十三、调控、发育与形态
 
 35. [基因调控理论：操纵子、中心法则与调控网络](35-gene-regulation-theory-operon-central-dogma-regulatory-networks.zh) — Escherichia coli 中 lac 操纵子的阻遏物–操纵基因控制以及真核生物中序列特异性的转录因子结合已验证；翻译与 mRNA–蛋白质耦合部分验证，逆转录以及蛋白质向核酸不存在序列信息流动在所引研究中缺乏直接实验检验；组合式 lac 调控与合成电路部分验证，网络模体主要基于统计调查，且真核生物远端增强子逻辑的预测仍然较差
+36. [调控与形态的进化：顺式调控变化、深层同源与沙漏模型](36-evolution-of-regulation-and-form-cis-regulatory-deep-homology-hourglass.zh) — 顺式调控突变改变果蝇和三刺鱼的形态，并在一项调查中在物种以上水平数量超过编码变化，但编码变化同样改变形态，且其主导地位存在争议，有争议；在果蝇、小鼠、鱿鱼和斑马鱼中的功能检验发现，保守的调控基因和增强子在非同源的眼和附肢中发挥作用，尽管保守网络并不意味着同源神经索，已验证；动物和植物中均出现胚胎中期的转录组或增强子保守性，而脊椎动物形态、多性状分析和系统发育方面的质疑挑战了其普遍性，部分验证
 50. [植物发育与植物特有的创新](50-plant-development-plant-specific-innovations.zh) — 生长素运输和力学产生叶序、C4 光合作用经重复的步骤进化部分验证；开花是综合决策、在 FLC 位点具有冬季的表观遗传记忆已验证（在 *Arabidopsis thaliana* 中）
 
 ### 十四、起源、大转变与复杂性的进化

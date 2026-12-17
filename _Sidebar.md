@@ -71,6 +71,7 @@
 
 ### XIII. Regulation, development and form
 - [35. Gene regulation theory: the operon, the central dogma and regulatory networks](35-gene-regulation-theory-operon-central-dogma-regulatory-networks)
+- [36. Evolution of regulation and form: cis-regulatory change, deep homology and the hourglass model](36-evolution-of-regulation-and-form-cis-regulatory-deep-homology-hourglass)
 - [50. Plant development and plant-specific innovations](50-plant-development-plant-specific-innovations)
 
 ### XIV. Origins, major transitions and the evolution of complexity
@@ -150,6 +151,7 @@
 
 ### 十三、调控、发育与形态
 - [35. 基因调控理论：操纵子、中心法则与调控网络](35-gene-regulation-theory-operon-central-dogma-regulatory-networks.zh)
+- [36. 调控与形态的进化：顺式调控变化、深层同源与沙漏模型](36-evolution-of-regulation-and-form-cis-regulatory-deep-homology-hourglass.zh)
 - [50. 植物发育与植物特有的创新](50-plant-development-plant-specific-innovations.zh)
 
 ### 十四、起源、大转变与复杂性的进化
