@@ -70,6 +70,7 @@
 - [34. Clonal selection and innate recognition: somatic evolution of immune receptors](34-clonal-selection-innate-recognition-immune-receptors)
 
 ### XIII. Regulation, development and form
+- [35. Gene regulation theory: the operon, the central dogma and regulatory networks](35-gene-regulation-theory-operon-central-dogma-regulatory-networks)
 - [50. Plant development and plant-specific innovations](50-plant-development-plant-specific-innovations)
 
 ### XVIII. Genomes in the long-read and machine-learning era
@@ -145,6 +146,7 @@
 - [34. 克隆选择与先天识别：免疫受体的体细胞进化](34-clonal-selection-innate-recognition-immune-receptors.zh)
 
 ### 十三、调控、发育与形态
+- [35. 基因调控理论：操纵子、中心法则与调控网络](35-gene-regulation-theory-operon-central-dogma-regulatory-networks.zh)
 - [50. 植物发育与植物特有的创新](50-plant-development-plant-specific-innovations.zh)
 
 ### 十八、长读长与机器学习时代的基因组
