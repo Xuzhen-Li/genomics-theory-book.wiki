@@ -103,6 +103,7 @@ English contents are first; the Chinese contents follow.
 ### XIV. Origins, major transitions and the evolution of complexity
 
 39. [The RNA world, quasispecies and the origin of the genetic code](39-rna-world-quasispecies-genetic-code-origin) — Partly verified (ribozyme-catalysed RNA polymerisation and an RNA peptidyl transferase; autonomous self-replication remains unachieved and RNA-first origins unresolved); Verified (quasispecies effects or fitness loss in poliovirus, coxsackievirus B3, alphaviruses and ExoN-deficient coronaviruses; theory separates lethal mutagenesis from error catastrophe); Partly verified (non-random single-base error tolerance; optimality is contested and its route remains open)
+40. [Domains of life, endosymbiosis and major evolutionary transitions](40-domains-of-life-endosymbiosis-major-evolutionary-transitions) — Verified (bacterial endosymbiotic origins of mitochondria and plastids and gene transfer to the nucleus supported by independent phylogenomic and genomic tests, whereas mitochondrial timing remains debated); Partly verified (heterogeneous-model phylogenomics places eukaryotic core genes within Archaea, near Asgard archaea, yet topology varies with gene, taxon and model choice and three-domain views persist); Contested (supported by models, syntheses and yeast experiments, yet comparative analyses infer minor roles for competition repression or that conflict reduction was unnecessary at origins)
 
 ### XVIII. Genomes in the long-read and machine-learning era
 
@@ -201,6 +202,7 @@ B. [Methods: distances, gene flow and the frequency spectrum](appendix-b-methods
 ### 十四、起源、大转变与复杂性的进化
 
 39. [RNA 世界、准种与遗传密码的起源](39-rna-world-quasispecies-genetic-code-origin.zh) — 核酶催化的 RNA 聚合与 RNA 肽基转移酶部分验证，自主自我复制仍未实现，且 RNA 优先起源尚未解决；脊髓灰质炎病毒、柯萨奇病毒 B3、甲病毒和 ExoN 缺陷型冠状病毒中的准种效应或适合度损失已验证，尽管理论将致死诱变与误差灾变区分开来；非随机的单碱基误差耐受性部分验证，最优性有争议且其路径仍未确定
+40. [生命的域、内共生与进化大转变](40-domains-of-life-endosymbiosis-major-evolutionary-transitions.zh) — 独立的系统发育基因组学和基因组检验支持线粒体和质体的细菌内共生起源以及向核的基因转移，而线粒体出现的时间仍有争论已验证；异质模型系统发育基因组学将真核生物核心基因置于古菌内部、靠近 Asgard 古菌的位置，但拓扑结构随基因、分类单元和模型选择而变化，且三域观点依然存在部分验证；得到模型、综合分析和酵母实验的支持，但比较分析推断竞争抑制的作用较小，或在起源时并不需要减少冲突有争议
 
 ### 十八、长读长与机器学习时代的基因组
 
