@@ -65,6 +65,7 @@
 - [32. Colonisation, range expansion and metapopulations](32-colonisation-range-expansion-metapopulations)
 - [43. Local adaptation, climate and evolutionary rescue](43-local-adaptation-climate-evolutionary-rescue)
 - [44. Community assembly, coexistence and biodiversity](44-community-assembly-coexistence-biodiversity)
+- [45. Plasticity, niche construction and the extended synthesis debate](45-plasticity-niche-construction-extended-synthesis)
 
 ### XII. Social evolution, coevolution and immunity
 - [33. Coevolution, the Red Queen and plant–pathogen arms races](33-coevolution-red-queen-plant-pathogen-arms-races)
@@ -149,6 +150,7 @@
 - [32. 定殖、范围扩张与集合种群](32-colonisation-range-expansion-metapopulations.zh)
 - [43. 局部适应、气候与进化拯救](43-local-adaptation-climate-evolutionary-rescue.zh)
 - [44. 群落构建、共存与生物多样性](44-community-assembly-coexistence-biodiversity.zh)
+- [45. 可塑性、生态位构建与扩展综合之争](45-plasticity-niche-construction-extended-synthesis.zh)
 
 ### 十二、社会进化、协同进化与免疫
 - [33. 协同进化、红皇后与植物—病原体军备竞赛](33-coevolution-red-queen-plant-pathogen-arms-races.zh)
