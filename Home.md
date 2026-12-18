@@ -93,6 +93,7 @@ English contents are first; the Chinese contents follow.
 
 33. [Coevolution, the Red Queen and plant–pathogen arms races](33-coevolution-red-queen-plant-pathogen-arms-races) — Verified (direct tests of rapid reciprocal host–parasite adaptation); Partly verified (pathogens maintaining diversity at plant resistance genes); Contested (coevolution with parasites maintaining sex)
 34. [Clonal selection and innate recognition: somatic evolution of immune receptors](34-clonal-selection-innate-recognition-immune-receptors) — Verified (somatic diversification and clonal selection of lymphocyte receptors; transposon origin of jawed-vertebrate RAG recombinase; germline-encoded pattern recognition of conserved microbial features)
+46. [Social evolution, cooperation and genomic conflict](46-social-evolution-cooperation-genomic-conflict) — A Partly verified (empirical parametrisations, comparative phylogenies, ant sex ratios and *Dictyostelium discoideum* assays support kin selection, while direct benefits and inclusive-fitness generality remain disputed); B Contested (cluster phenotypes and a mouse–human atlas align with parental conflict, yet many loci lack functional tests and alternative theories persist); C Partly verified (sweeps, nucleo-mitochondrial conflict, spore killers and caged gene drives are shown, whereas natural incidence and field spread remain unresolved)
 
 ### XIII. Regulation, development and form
 
@@ -194,6 +195,7 @@ B. [Methods: distances, gene flow and the frequency spectrum](appendix-b-methods
 
 33. [协同进化、红皇后与植物—病原体军备竞赛](33-coevolution-red-queen-plant-pathogen-arms-races.zh) — 快速的宿主—寄生虫相互适应的直接检验已验证；病原体维持植物抗性基因多样性部分验证；与寄生虫的协同进化维持有性生殖有争议
 34. [克隆选择与先天识别：免疫受体的体细胞进化](34-clonal-selection-innate-recognition-immune-receptors.zh) — 淋巴细胞受体的体细胞多样化与克隆选择、有颌脊椎动物 RAG 重组酶的转座子起源、对保守微生物特征的胚系编码模式识别已验证
+46. [社会进化、合作与基因组冲突](46-social-evolution-cooperation-genomic-conflict.zh) — A 部分验证（实证参数化、系统发育比较、蚂蚁性比和 *Dictyostelium discoideum* 实验支持亲缘选择，而直接收益与广义适合度的普适性仍存在争议）；B 有争议（基因簇表型和小鼠—人类图谱与亲代冲突一致，但许多位点缺乏功能检验且替代理论仍然存在）；C 部分验证（已表明存在选择性清除、核—线粒体冲突、孢子杀手和笼养基因驱动，而自然发生率与野外扩散仍未解决）
 
 ### 十三、调控、发育与形态
 

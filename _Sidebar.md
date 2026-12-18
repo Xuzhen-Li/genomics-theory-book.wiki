@@ -70,6 +70,7 @@
 ### XII. Social evolution, coevolution and immunity
 - [33. Coevolution, the Red Queen and plant–pathogen arms races](33-coevolution-red-queen-plant-pathogen-arms-races)
 - [34. Clonal selection and innate recognition: somatic evolution of immune receptors](34-clonal-selection-innate-recognition-immune-receptors)
+- [46. Social evolution, cooperation and genomic conflict](46-social-evolution-cooperation-genomic-conflict)
 
 ### XIII. Regulation, development and form
 - [35. Gene regulation theory: the operon, the central dogma and regulatory networks](35-gene-regulation-theory-operon-central-dogma-regulatory-networks)
@@ -155,6 +156,7 @@
 ### 十二、社会进化、协同进化与免疫
 - [33. 协同进化、红皇后与植物—病原体军备竞赛](33-coevolution-red-queen-plant-pathogen-arms-races.zh)
 - [34. 克隆选择与先天识别：免疫受体的体细胞进化](34-clonal-selection-innate-recognition-immune-receptors.zh)
+- [46. 社会进化、合作与基因组冲突](46-social-evolution-cooperation-genomic-conflict.zh)
 
 ### 十三、调控、发育与形态
 - [35. 基因调控理论：操纵子、中心法则与调控网络](35-gene-regulation-theory-operon-central-dogma-regulatory-networks.zh)
