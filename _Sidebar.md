@@ -79,6 +79,7 @@
 - [37. Robustness, canalization and genetic assimilation](37-robustness-canalization-genetic-assimilation)
 - [38. The ABC model of floral organ identity](38-abc-model-floral-organ-identity)
 - [48. The 3D genome, chromatin states, condensates and non-coding RNA](48-3d-genome-chromatin-states-condensates-noncoding-rna)
+- [49. Morphogenesis, pattern formation, regeneration and cell identity](49-morphogenesis-pattern-formation-regeneration-cell-identity)
 - [50. Plant development and plant-specific innovations](50-plant-development-plant-specific-innovations)
 
 ### XIV. Origins, major transitions and the evolution of complexity
@@ -167,6 +168,7 @@
 - [37. 稳健性、渠限化与遗传同化](37-robustness-canalization-genetic-assimilation.zh)
 - [38. 花器官特征的 ABC 模型](38-abc-model-floral-organ-identity.zh)
 - [48. 三维基因组、染色质状态、凝聚体与非编码 RNA](48-3d-genome-chromatin-states-condensates-noncoding-rna.zh)
+- [49. 形态发生、模式形成、再生与细胞身份](49-morphogenesis-pattern-formation-regeneration-cell-identity.zh)
 - [50. 植物发育与植物特有的创新](50-plant-development-plant-specific-innovations.zh)
 
 ### 十四、起源、大转变与复杂性的进化
