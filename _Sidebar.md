@@ -90,6 +90,7 @@
 
 ### XV. Microbial and viral worlds
 - [53. Microbial species, pangenomes and the tree of life](53-microbial-species-pangenomes-tree-of-life)
+- [54. Viruses: origins, giant viruses and the virosphere](54-viruses-origins-giant-viruses-virosphere)
 
 ### XVIII. Genomes in the long-read and machine-learning era
 - [60. Complete genomes and structural variation](60-complete-genomes-structural-variation)
@@ -184,6 +185,7 @@
 
 ### 十五、微生物与病毒世界
 - [53. 微生物物种、泛基因组与生命树](53-microbial-species-pangenomes-tree-of-life.zh)
+- [54. 病毒：起源、巨型病毒与病毒圈](54-viruses-origins-giant-viruses-virosphere.zh)
 
 ### 十八、长读长与机器学习时代的基因组
 - [60. 完整基因组与结构变异](60-complete-genomes-structural-variation.zh)
