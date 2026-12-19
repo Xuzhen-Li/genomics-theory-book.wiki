@@ -122,6 +122,10 @@
 | [15](15-c-value-enigma.zh) | 15.2 | 本书绘制 | [fig15_2_genome_size_balance.png](https://github.com/Xuzhen-Li/genomics-theory-book/raw/main/book/figures/ch15/fig15_2_genome_size_balance.png) |
 | [16](16-junk-dna-encode.zh) | 16.1 | 转载（Rands 2014, Fig. 3） | [rands2014_fig3.png](https://github.com/Xuzhen-Li/genomics-theory-book/raw/main/book/figures/ch16/published/rands2014_fig3.png) |
 | [16](16-junk-dna-encode.zh) | 16.2 | 本书绘制 | [fig16_2_mutational_load_limit.png](https://github.com/Xuzhen-Li/genomics-theory-book/raw/main/book/figures/ch16/fig16_2_mutational_load_limit.png) |
+| [16](16-junk-dna-encode.zh) | 16.3 | 本书绘制 | [fig16_3_functional_fraction_estimates.png](https://github.com/Xuzhen-Li/genomics-theory-book/raw/main/book/figures/ch16/fig16_3_functional_fraction_estimates.png) |
+| [16](16-junk-dna-encode.zh) | 16.4 | 本书绘制 | [fig16_4_plant_genome_repeat_content.png](https://github.com/Xuzhen-Li/genomics-theory-book/raw/main/book/figures/ch16/fig16_4_plant_genome_repeat_content.png) |
+| [16](16-junk-dna-encode.zh) | 16.5 | 本书绘制 | [fig16_5_graur_load_bound.png](https://github.com/Xuzhen-Li/genomics-theory-book/raw/main/book/figures/ch16/fig16_5_graur_load_bound.png) |
+| [16](16-junk-dna-encode.zh) | 16.6 | 本书绘制 | [fig16_6_cvalue_genome_partition.png](https://github.com/Xuzhen-Li/genomics-theory-book/raw/main/book/figures/ch16/fig16_6_cvalue_genome_partition.png) |
 | [17](17-selfish-dna-transposable-elements.zh) | 17.1 | 转载（Carrier 2012, Fig. 3） | [carrier2012_fig3.png](https://github.com/Xuzhen-Li/genomics-theory-book/raw/main/book/figures/ch17/published/carrier2012_fig3.png) |
 | [17](17-selfish-dna-transposable-elements.zh) | 17.2 | 本书绘制 | [fig17_2_element_invasion.png](https://github.com/Xuzhen-Li/genomics-theory-book/raw/main/book/figures/ch17/fig17_2_element_invasion.png) |
 | [18](18-drift-barrier-mutational-hazard.zh) | 18.1 | 转载（Bergeron 2023, Fig. 3） | [bergeron2023_fig3.png](https://github.com/Xuzhen-Li/genomics-theory-book/raw/main/book/figures/ch18/published/bergeron2023_fig3.png) |
