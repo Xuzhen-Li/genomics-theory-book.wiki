@@ -85,6 +85,7 @@
 ### XIV. Origins, major transitions and the evolution of complexity
 - [39. The RNA world, quasispecies and the origin of the genetic code](39-rna-world-quasispecies-genetic-code-origin)
 - [40. Domains of life, endosymbiosis and major evolutionary transitions](40-domains-of-life-endosymbiosis-major-evolutionary-transitions)
+- [51. Prebiotic chemistry, protocells and the last universal common ancestor](51-prebiotic-chemistry-protocells-last-universal-common-ancestor)
 
 ### XVIII. Genomes in the long-read and machine-learning era
 - [60. Complete genomes and structural variation](60-complete-genomes-structural-variation)
@@ -174,6 +175,7 @@
 ### 十四、起源、大转变与复杂性的进化
 - [39. RNA 世界、准种与遗传密码的起源](39-rna-world-quasispecies-genetic-code-origin.zh)
 - [40. 生命的域、内共生与进化大转变](40-domains-of-life-endosymbiosis-major-evolutionary-transitions.zh)
+- [51. 前生命化学、原细胞与最后的共同祖先](51-prebiotic-chemistry-protocells-last-universal-common-ancestor.zh)
 
 ### 十八、长读长与机器学习时代的基因组
 - [60. 完整基因组与结构变异](60-complete-genomes-structural-variation.zh)
