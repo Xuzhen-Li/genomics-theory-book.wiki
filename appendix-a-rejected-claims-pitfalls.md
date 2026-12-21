@@ -37,6 +37,7 @@ Several famous claims survive, but only after their scope was reduced. The neutr
 - **Heritability depends on the estimator.** Family designs can be inflated by shared environment or interactions [18, 19], and variance explained by significant hits is not the whole genetic contribution ([Chapter 30](30-missing-heritability-omnigenic)).
 - **Clonal crops are special.** Clone-to-clone differences are not segregation ([Chapter 1](01-mendelian-inheritance)); somatic variants among clones are not population polymorphisms ([Chapter 6](06-molecular-clock)); clonal crops are not frozen genomes ([Chapter 11](11-muller-ratchet-sex)); in Chardonnay one gene in seven is hemizygous because of structural variants [20] ([Chapter 29](29-pangenomes-organelle-transfer-hgt)); and methylation contexts differ in how well they track clonal lineage ([Chapter 28](28-transgenerational-epigenetic-inheritance)).
 - **A Mendelian ratio is a baseline, not a universal count.** Mendel’s seven F2 counts sit close to 3:1, but closeness alone does not prove fabrication ([Chapter 1](01-mendelian-inheritance)). Raw recombination fractions are not map distances, a tetraploid duplex heterozygote does not give a diploid 3:1 ratio, and organelle genomes are not always transmitted by the mother ([Chapter 1](01-mendelian-inheritance)).
+- **Satellite turnover is not a drive assay.** Homogenisation, unequal crossover, molecular drive and transposon invasion also change centromeric arrays, and a complete assembly maps sequence without counting eggs ([Chapter 25](25-centromere-drive)). One holocentric result is not the holocentric result: *Luzula* and Cyperaceae disagree on CenH3 positive selection ([Chapter 25](25-centromere-drive)).
 - **A hybrid incompatibility does not start in a fitness valley.** The Bateson–Dobzhansky–Muller model lets each lineage stay fit while the unfit combination appears only in hybrids ([Chapter 27](27-dobzhansky-muller-incompatibilities)). A quadratic decline of hybrid fitness is also not by itself a snowball, because heterosis among young species pairs can produce a lag. Illustrative snowball probabilities in the chapter figures are not the Orr and Turelli estimate of about 10⁻⁶ per pair.
 
 ## A.5 Glossary of terms and symbols
@@ -69,7 +70,7 @@ Several famous claims survive, but only after their scope was reduced. The neutr
 
 ## A.6 Figure index
 
-The book has 30 reproduced figures, each published under CC BY 4.0 and credited in its caption, 61 figures drawn for the book with scripts in `book/scripts/`, and 1 figure redrawn from reported values, plus Figure A.1 below.
+The book has 30 reproduced figures, each published under CC BY 4.0 and credited in its caption, 65 figures drawn for the book with scripts in `book/scripts/`, and 1 figure redrawn from reported values, plus Figure A.1 below.
 
 | Chapter | Figure | Kind | File |
 |---|---|---|---|
@@ -153,6 +154,10 @@ The book has 30 reproduced figures, each published under CC BY 4.0 and credited 
 | [24](24-codon-usage-bias) | 24.2 | Drawn for the book | [fig24_2_codon_selection.png](https://github.com/Xuzhen-Li/genomics-theory-book/raw/main/book/figures/ch24/fig24_2_codon_selection.png) |
 | [25](25-centromere-drive) | 25.1 | Reproduced (Maheshwari 2015, Fig. 3) | [maheshwari2015_fig3.png](https://github.com/Xuzhen-Li/genomics-theory-book/raw/main/book/figures/ch25/published/maheshwari2015_fig3.png) |
 | [25](25-centromere-drive) | 25.2 | Drawn for the book | [fig25_2_centromere_drive.png](https://github.com/Xuzhen-Li/genomics-theory-book/raw/main/book/figures/ch25/fig25_2_centromere_drive.png) |
+| [25](25-centromere-drive) | 25.3 | Drawn for the book | [fig25_3_female_meiosis_drive.png](https://github.com/Xuzhen-Li/genomics-theory-book/raw/main/book/figures/ch25/fig25_3_female_meiosis_drive.png) |
+| [25](25-centromere-drive) | 25.4 | Drawn for the book | [fig25_4_satellite_turnover_routes.png](https://github.com/Xuzhen-Li/genomics-theory-book/raw/main/book/figures/ch25/fig25_4_satellite_turnover_routes.png) |
+| [25](25-centromere-drive) | 25.5 | Drawn for the book | [fig25_5_female_male_meiosis_cost.png](https://github.com/Xuzhen-Li/genomics-theory-book/raw/main/book/figures/ch25/fig25_5_female_male_meiosis_cost.png) |
+| [25](25-centromere-drive) | 25.6 | Drawn for the book | [fig25_6_satellite_cenpa_suppressor.png](https://github.com/Xuzhen-Li/genomics-theory-book/raw/main/book/figures/ch25/fig25_6_satellite_cenpa_suppressor.png) |
 | [26](26-sex-chromosomes-y-degeneration-haldane) | 26.1 | Reproduced (Muyle 2012, Fig. 1) | [muyle2012_fig1.png](https://github.com/Xuzhen-Li/genomics-theory-book/raw/main/book/figures/ch26/published/muyle2012_fig1.png) |
 | [26](26-sex-chromosomes-y-degeneration-haldane) | 26.2 | Drawn for the book | [fig26_2_haldane_dominance.png](https://github.com/Xuzhen-Li/genomics-theory-book/raw/main/book/figures/ch26/fig26_2_haldane_dominance.png) |
 | [27](27-dobzhansky-muller-incompatibilities) | 27.1 | Reproduced (Zuellig 2018, Fig. 7) | [zuellig2018_fig7.png](https://github.com/Xuzhen-Li/genomics-theory-book/raw/main/book/figures/ch27/published/zuellig2018_fig7.png) |
