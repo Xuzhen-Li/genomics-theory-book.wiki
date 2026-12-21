@@ -133,6 +133,7 @@ English contents are first; the Chinese contents follow.
 
 60. [Complete genomes and structural variation](60-complete-genomes-structural-variation) — Verified (structural variants common and often large; repeats and centromeres evolving fast); Partly verified (graph pangenomes removing reference bias)
 61. [Genealogies at scale, machine learning and protein evolution](61-genealogies-at-scale-machine-learning-protein-evolution) — Partly verified (whole-genome genealogies for thousands of genomes; supervised learning compared with summary statistics); Contested (deep models capturing causal regulatory logic)
+62. [Genome engineering and gene drives](62-genome-engineering-gene-drives) — Verified (programmable nucleases: independent experiments directly demonstrate programmable RNA-guided cleavage and editing in bacteria, human cells and crop plants including bread wheat, apple, pear, potato, cassava and grapevine); Verified (prime editing: targeted substitutions, small insertions and small deletions without double-strand breaks or donor DNA are demonstrated in human cell lines, mouse neurons, rice and wheat protoplasts, regenerated rice plants and maize); Partly verified (gene drives: super-Mendelian inheritance and suppression or modification are demonstrated in laboratory crosses, caged insects and the female mouse germline, whereas wild-population spread, resistance evolution in nature and ecological risk rest on models and risk frameworks rather than field releases)
 
 ### Appendix
 
@@ -256,6 +257,7 @@ B. [Methods: distances, gene flow and the frequency spectrum](appendix-b-methods
 
 60. [完整基因组与结构变异](60-complete-genomes-structural-variation.zh) — 结构变异常见且往往很大、重复序列和着丝粒进化迅速已验证；图泛基因组消除参考偏倚部分验证
 61. [大规模谱系、机器学习与蛋白进化](61-genealogies-at-scale-machine-learning-protein-evolution.zh) — 数千个基因组的全基因组谱系、与基于汇总统计量的方法相比的监督学习部分验证；深度模型捕捉因果调控逻辑有争议
+62. [基因组工程与基因驱动](62-genome-engineering-gene-drives.zh) — 可编程核酸酶：多项独立实验在细菌、人类细胞以及面包小麦、苹果、梨、马铃薯、木薯和葡萄等作物中直接证实了可编程RNA引导切割与编辑，已验证；先导编辑：在人类细胞系、小鼠神经元、水稻与小麦原生质体、再生水稻植株及玉米中证实了不依赖双链断裂或供体DNA的靶向替换、小片段插入与小片段缺失，已验证；基因驱动：超孟德尔遗传以及群体抑制或修饰已在实验室杂交、笼养昆虫群体及雌性小鼠生殖系中得到证实，而野生群体扩散、自然界抗性演化与生态风险仍依赖模型和风险评估框架，尚无田间释放数据，部分验证
 
 ### 附录
 
