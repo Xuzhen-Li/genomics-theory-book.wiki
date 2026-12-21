@@ -36,6 +36,7 @@ Several famous claims survive, but only after their scope was reduced. The neutr
 - **Small first studies overestimate.** The first association study often reports a stronger effect than later ones [14] ([Chapter 30](30-missing-heritability-omnigenic)).
 - **Heritability depends on the estimator.** Family designs can be inflated by shared environment or interactions [18, 19], and variance explained by significant hits is not the whole genetic contribution ([Chapter 30](30-missing-heritability-omnigenic)).
 - **Clonal crops are special.** Clone-to-clone differences are not segregation ([Chapter 1](01-mendelian-inheritance)); somatic variants among clones are not population polymorphisms ([Chapter 6](06-molecular-clock)); clonal crops are not frozen genomes ([Chapter 11](11-muller-ratchet-sex)); in Chardonnay one gene in seven is hemizygous because of structural variants [20] ([Chapter 29](29-pangenomes-organelle-transfer-hgt)); and methylation contexts differ in how well they track clonal lineage ([Chapter 28](28-transgenerational-epigenetic-inheritance)).
+- **A Mendelian ratio is a baseline, not a universal count.** Mendel’s seven F2 counts sit close to 3:1, but closeness alone does not prove fabrication ([Chapter 1](01-mendelian-inheritance)). Raw recombination fractions are not map distances, a tetraploid duplex heterozygote does not give a diploid 3:1 ratio, and organelle genomes are not always transmitted by the mother ([Chapter 1](01-mendelian-inheritance)).
 - **A hybrid incompatibility does not start in a fitness valley.** The Bateson–Dobzhansky–Muller model lets each lineage stay fit while the unfit combination appears only in hybrids ([Chapter 27](27-dobzhansky-muller-incompatibilities)). A quadratic decline of hybrid fitness is also not by itself a snowball, because heterosis among young species pairs can produce a lag. Illustrative snowball probabilities in the chapter figures are not the Orr and Turelli estimate of about 10⁻⁶ per pair.
 
 ## A.5 Glossary of terms and symbols
@@ -68,13 +69,16 @@ Several famous claims survive, but only after their scope was reduced. The neutr
 
 ## A.6 Figure index
 
-The book has 30 reproduced figures, each published under CC BY 4.0 and credited in its caption, and 37 figures drawn for the book with scripts in `book/scripts/`, plus Figure A.1 below.
+The book has 30 reproduced figures, each published under CC BY 4.0 and credited in its caption, 61 figures drawn for the book with scripts in `book/scripts/`, and 1 figure redrawn from reported values, plus Figure A.1 below.
 
 | Chapter | Figure | Kind | File |
 |---|---|---|---|
 | [1](01-mendelian-inheritance) | 1.1 | Reproduced (Massonnet 2020, Fig. 6) | [massonnet2020_fig6.png](https://github.com/Xuzhen-Li/genomics-theory-book/raw/main/book/figures/ch01/published/massonnet2020_fig6.png) |
 | [1](01-mendelian-inheritance) | 1.2 | Drawn for the book | [fig01_2_mendel_exceptions_schematic.png](https://github.com/Xuzhen-Li/genomics-theory-book/raw/main/book/figures/ch01/fig01_2_mendel_exceptions_schematic.png) |
 | [1](01-mendelian-inheritance) | 1.3 | Drawn for the book | [fig01_3_segregation_power_sim.png](https://github.com/Xuzhen-Li/genomics-theory-book/raw/main/book/figures/ch01/fig01_3_segregation_power_sim.png) |
+| [1](01-mendelian-inheritance) | 1.4 | Drawn for the book | [fig01_4_polygenic_convergence.png](https://github.com/Xuzhen-Li/genomics-theory-book/raw/main/book/figures/ch01/fig01_4_polygenic_convergence.png) |
+| [1](01-mendelian-inheritance) | 1.5 | Drawn for the book | [fig01_5_mendel_f2_counts.png](https://github.com/Xuzhen-Li/genomics-theory-book/raw/main/book/figures/ch01/fig01_5_mendel_f2_counts.png) |
+| [1](01-mendelian-inheritance) | 1.6 | Drawn for the book | [fig01_6_haldane_tetrasomic.png](https://github.com/Xuzhen-Li/genomics-theory-book/raw/main/book/figures/ch01/fig01_6_haldane_tetrasomic.png) |
 | [2](02-hardy-weinberg) | 2.1 | Reproduced (Stoeckel 2014, Fig. 1) | [stoeckel2014_fig1.png](https://github.com/Xuzhen-Li/genomics-theory-book/raw/main/book/figures/ch02/published/stoeckel2014_fig1.png) |
 | [2](02-hardy-weinberg) | 2.2 | Drawn for the book | [fig02_2_heterozygosity_departures_sim.png](https://github.com/Xuzhen-Li/genomics-theory-book/raw/main/book/figures/ch02/fig02_2_heterozygosity_departures_sim.png) |
 | [2](02-hardy-weinberg) | 2.3 | Drawn for the book | [fig02_3_reading_departures_schematic.png](https://github.com/Xuzhen-Li/genomics-theory-book/raw/main/book/figures/ch02/fig02_3_reading_departures_schematic.png) |
