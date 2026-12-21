@@ -99,6 +99,7 @@
 
 ### XVII. Brains, behaviour, information and design
 - [58. Brains, behaviour and the theory of neural computation](58-brains-behaviour-neural-computation)
+- [59. Information, noise and design principles of cells](59-information-noise-design-principles-of-cells)
 
 ### XVIII. Genomes in the long-read and machine-learning era
 - [60. Complete genomes and structural variation](60-complete-genomes-structural-variation)
@@ -202,6 +203,7 @@
 
 ### 十七、大脑、行为、信息与设计
 - [58. 大脑、行为与神经计算理论](58-brains-behaviour-neural-computation.zh)
+- [59. 信息、噪声与细胞的设计原则](59-information-noise-design-principles-of-cells.zh)
 
 ### 十八、长读长与机器学习时代的基因组
 - [60. 完整基因组与结构变异](60-complete-genomes-structural-variation.zh)
