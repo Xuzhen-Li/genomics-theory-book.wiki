@@ -122,6 +122,7 @@ English contents are first; the Chinese contents follow.
 ### XVI. Somatic evolution, ageing and cancer
 
 56. [Somatic evolution and cancer](56-somatic-evolution-cancer) — Verified (cancer as multistage somatic evolution: tumour sequencing shows multistage alterations, clonal ordering and subclonal selection, though neutrality and plasticity remain debated); Verified (normal tissues as mosaics of selected driver clones: normal-tissue sequencing shows positively selected driver clones in skin and oesophagus plus drivers across organs, though burden varies and clinical impact stays open); Partly verified (Peto’s paradox via evolved defences: zoo and necropsy mammalian surveys show flat size–lifespan risk, with elephant and rodent defence tests, while whale candidates await test)
+57. [Ageing: theories and the diversity of senescence](57-ageing-theories-diversity-of-senescence) — Partly verified (extrinsic mortality and the evolution of ageing: experimental evolution in *Drosophila* and comparative vertebrate demography link extrinsic mortality to ageing rates, whereas wild guppies show mosaic senescence and theory questions mutation accumulation); Partly verified (disposable-soma trade-offs and dietary restriction: survival costs of reproduction are widespread and dietary restriction extends lifespan across model species, but resource-allocation mechanisms can be uncoupled and primate survival results diverge); Partly verified (epigenetic clocks and the diversity of senescence: epigenetic clocks predict chronological age across human and mammalian tissues and associate with mortality risk, and comparative demography documents diverse trajectories across taxa, but biological-age measures show low agreement and causal status remains open)
 
 ### XVIII. Genomes in the long-read and machine-learning era
 
@@ -239,6 +240,7 @@ B. [Methods: distances, gene flow and the frequency spectrum](appendix-b-methods
 ### 十六、体细胞进化、衰老与癌症
 
 56. [体细胞进化与癌症](56-somatic-evolution-cancer.zh) — 癌症是多阶段体细胞演化过程：肿瘤测序显示多阶段变异、克隆时序与亚克隆选择，但中性演化与可塑性仍存争议，已验证；正常组织是受选择驱动克隆的嵌合体：正常组织测序显示皮肤与食管存在受正选择的驱动克隆，且多器官存在驱动突变，但突变负荷各异、临床影响尚待明确，已验证；通过演化出的防御机制破解佩托悖论：动物园与尸检哺乳动物调查显示体型与寿命相关的癌症风险曲线平坦，大象与啮齿动物防御机制已获实验检验，而鲸类候选机制尚待检验，部分验证
+57. [衰老：理论与衰老的多样性](57-ageing-theories-diversity-of-senescence.zh) — 外源死亡率与衰老的进化：果蝇实验进化与脊椎动物比较人口学支持外源死亡率与衰老速率相关，但野生孔雀鱼呈现镶嵌式衰老，且理论研究质疑突变积累的作用，部分验证；一次性体细胞权衡与饮食限制：繁殖的生存代价普遍存在，且饮食限制可延长多种模式物种的寿命，但资源分配机制可解偶联，且灵长类生存结果存在分歧，部分验证；表观遗传时钟与衰老的多样性：表观遗传时钟可在人类与哺乳动物组织中预测实足年龄并与死亡风险相关，且比较人口学记录了跨类群的多样化轨迹，但生物学年龄指标之间一致性较低且因果地位尚未解决，部分验证
 
 ### 十八、长读长与机器学习时代的基因组
 
