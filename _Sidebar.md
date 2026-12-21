@@ -93,6 +93,9 @@
 - [54. Viruses: origins, giant viruses and the virosphere](54-viruses-origins-giant-viruses-virosphere)
 - [55. Antibiotic resistance and the evolution of microbial communities](55-antibiotic-resistance-microbial-communities)
 
+### XVI. Somatic evolution, ageing and cancer
+- [56. Somatic evolution and cancer](56-somatic-evolution-cancer)
+
 ### XVIII. Genomes in the long-read and machine-learning era
 - [60. Complete genomes and structural variation](60-complete-genomes-structural-variation)
 - [61. Genealogies at scale, machine learning and protein evolution](61-genealogies-at-scale-machine-learning-protein-evolution)
@@ -188,6 +191,9 @@
 - [53. 微生物物种、泛基因组与生命树](53-microbial-species-pangenomes-tree-of-life.zh)
 - [54. 病毒：起源、巨型病毒与病毒圈](54-viruses-origins-giant-viruses-virosphere.zh)
 - [55. 抗生素耐药与微生物群落的进化](55-antibiotic-resistance-microbial-communities.zh)
+
+### 十六、体细胞进化、衰老与癌症
+- [56. 体细胞进化与癌症](56-somatic-evolution-cancer.zh)
 
 ### 十八、长读长与机器学习时代的基因组
 - [60. 完整基因组与结构变异](60-complete-genomes-structural-variation.zh)
