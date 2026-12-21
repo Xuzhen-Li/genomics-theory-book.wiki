@@ -97,6 +97,9 @@
 - [56. Somatic evolution and cancer](56-somatic-evolution-cancer)
 - [57. Ageing: theories and the diversity of senescence](57-ageing-theories-diversity-of-senescence)
 
+### XVII. Brains, behaviour, information and design
+- [58. Brains, behaviour and the theory of neural computation](58-brains-behaviour-neural-computation)
+
 ### XVIII. Genomes in the long-read and machine-learning era
 - [60. Complete genomes and structural variation](60-complete-genomes-structural-variation)
 - [61. Genealogies at scale, machine learning and protein evolution](61-genealogies-at-scale-machine-learning-protein-evolution)
@@ -196,6 +199,9 @@
 ### 十六、体细胞进化、衰老与癌症
 - [56. 体细胞进化与癌症](56-somatic-evolution-cancer.zh)
 - [57. 衰老：理论与衰老的多样性](57-ageing-theories-diversity-of-senescence.zh)
+
+### 十七、大脑、行为、信息与设计
+- [58. 大脑、行为与神经计算理论](58-brains-behaviour-neural-computation.zh)
 
 ### 十八、长读长与机器学习时代的基因组
 - [60. 完整基因组与结构变异](60-complete-genomes-structural-variation.zh)
